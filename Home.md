@@ -1,4 +1,4 @@
-# Welcome to the PaypoomDaemon wiki!
+# Welcome to PaypoomDaemon wiki!
 
 A simple tool to admin servers via RCON. For all OS that support python.
 
